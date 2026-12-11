@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SESMT Rio Verde — Painel da TV</title>
+  <link rel="icon" type="image/png" href="static/favicon.png?v=1794937567">
+  <link rel="stylesheet" href="static/tv.css?v=1797001105">
+</head>
+<body>
+<!-- Painel da TV para o chão de fábrica. A placa de dias sem acidentes é fixa (volta a cada 3 telas);
+     as outras saem de um "baralho" variado montado em tv.js. Só números agregados: nada de nome ou CID. -->
+<header class="tv-topo">
+  <img src="static/logo-brejeiro-p.png?v=1794937567" alt="Brejeiro" class="tv-logo">
+  <div class="tv-titulo"><b>Segurança do Trabalho • Rio Verde</b><span id="tv-nome-tela">Segurança em primeiro lugar</span></div>
+  <div class="tv-espaco"></div>
+  <div class="tv-relogio"><b id="tv-hora">--:--</b><span id="tv-data"></span></div>
+</header>
+
+<main class="tv-telas">
+  <!-- placa fixa -->
+  <section class="tv-tela" id="tela-placa" data-nome="Dias sem acidentes">
+    <div class="placa">
+      <h1>ESTAMOS TRABALHANDO HÁ</h1>
+      <div class="placa-grandes">
+        <div class="placa-dias" id="p-caixa-dias"><span id="p-rot-dias">DIAS SEM ACIDENTES</span><b id="p-dias">—</b><em id="p-msg-dias"></em></div>
+        <div class="placa-recorde"><span>NOSSO RECORDE (DIAS)</span><b id="p-recorde">—</b><em id="p-msg-recorde"></em></div>
+      </div>
+      <div class="placa-mini">
+        <div><span>ÚLTIMO ACIDENTE</span><b id="p-ultimo">—</b><small id="p-ultimo-sub"></small></div>
+        <div><span>CAMINHO ATÉ O RECORDE</span><b id="p-prog">—</b><div class="barra"><i id="p-barra"></i></div></div>
+        <div><span>PRÓXIMA META</span><b id="p-marco">—</b><small id="p-marco-sub"></small></div>
+      </div>
+      <p class="placa-meta">META: ACIDENTE ZERO • CADA DIA CONTA • CUIDE DE VOCÊ E DO COLEGA</p>
+    </div>
+  </section>
+  <!-- tela variável: o conteúdo muda a cada vez (tv.js) -->
+  <section class="tv-tela" id="tela-var" data-nome=""></section>
+</main>
+
+<footer class="tv-rodape">
+  <span id="tv-atualizado"></span>
+  <span>Use EPI • Viu, falou • Sua família espera por você em casa</span>
+  <div class="tv-progresso"><i id="tv-progresso"></i></div>
+</footer>
+
+<script src="static/vendor/chart.umd.min.js?v=1792774127"></script>
+<script>window.TV_FONTE = { api: "dados.json", foto: (id) => `fotos/${id}.jpg`, login: false };</script>
+<script src="static/tv.js?v=1797005995"></script>
+<script src="static/tv-musica.js?v=1797007497"></script>
+</body>
+</html>
